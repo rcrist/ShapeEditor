@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "canvasWidth": 1040.0,
+  "canvasHeight": 679.2,
+  "items": [
+    {"type": "rectangle", "x": 0.0, "y": 0.0, "width": 100.0, "height": 100.0, "arcWidth": 0.0, "arcHeight": 0.0, "layoutX": 0.0, "layoutY": 0.0, "translateX": 137.60000610351562, "translateY": 73.59999084472656, "rotation": 0.0, "fill": [0.0, 0.0, 1.0, 1.0], "stroke": [1.0, 0.0, 0.0, 1.0], "strokeWidth": 5.0},
+    {"type": "circle", "centerX": 100.0, "centerY": 100.0, "radius": 50.0, "layoutX": 0.0, "layoutY": 0.0, "translateX": 236.80001831054688, "translateY": 29.600006103515625, "rotation": 0.0, "fill": [0.0, 0.501960813999176, 0.0, 1.0], "stroke": [0.501960813999176, 0.0, 0.501960813999176, 1.0], "strokeWidth": 5.0},
+    {"type": "polygon", "points": [200.0, 200.0, 300.0, 300.0, 200.0, 300.0], "layoutX": 0.0, "layoutY": 0.0, "translateX": 240.80001831054688, "translateY": -124.00001525878906, "rotation": 0.0, "fill": [0.529411792755127, 0.8078431487083435, 0.9215686321258545, 1.0], "stroke": [1.0, 0.6470588445663452, 0.0, 1.0], "strokeWidth": 3.0},
+    {"type": "polyline", "points": [50.0, 100.0, 100.0, 50.0, 150.0, 100.0], "layoutX": 0.0, "layoutY": 0.0, "translateX": 552.7999877929688, "translateY": 57.600006103515625, "rotation": 0.0, "fill": null, "stroke": [0.529411792755127, 0.8078431487083435, 0.9215686321258545, 1.0], "strokeWidth": 3.0},
+    {"type": "text", "text": "Hello JavaFX World!", "x": 328.4296875, "y": 331.92657470703125, "fontName": "Verdana", "fontSize": 32.0, "layoutX": 0.0, "layoutY": 0.0, "translateX": -65.5999755859375, "translateY": -64.00001525878906, "rotation": 0.0, "fill": [1.0, 1.0, 1.0, 1.0], "stroke": null, "strokeWidth": 1.0},
+    {"type": "image", "sprite": "PAC_MAN", "x": 0.0, "y": 0.0, "fitWidth": 0.0, "fitHeight": 0.0, "preserveRatio": false, "layoutX": 368.0, "layoutY": 287.20001220703125, "translateX": 0.0, "translateY": 0.0, "rotation": 0.0},
+    {"type": "svgPath", "content": "M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09 C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5 c0 3.78-3.4 6.86-8.55 11.54L12 21.35z", "fillRule": "NON_ZERO", "layoutX": 388.0, "layoutY": 306.8500213623047, "translateX": 72.79998779296875, "translateY": 6.399993896484375, "rotation": 0.0, "fill": [0.8627451062202454, 0.0784313753247261, 0.23529411852359772, 1.0], "stroke": [0.545098066329956, 0.0, 0.0, 1.0], "strokeWidth": 2.0}
+  ]
+}
